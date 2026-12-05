@@ -1,5 +1,7 @@
 # Agna School
 
+https://divyanshusingh51.github.io/AgnaSchool/
+
 A website for students to learn, share and try new things: a social feed with
 topic circles, Classwork (Learn → Practice → Test), 22 Launchpad real-world
 skills, an Events list, and voice rooms.
